@@ -68,7 +68,7 @@ doit sdist
 ### Создание HTML документации и её просмотр:
 ```
 doit html
-google-chrome build/html/index.html
+google-chrome doc/_build/html/index.html
 ```
 
 ### Проверка стиля кода согласно flake8:
