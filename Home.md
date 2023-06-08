@@ -11,7 +11,7 @@ pip3 install pipenv
 pipenv shell
 git clone git@github.com:CatherineFish/TypingSpeedTest.git
 cd TypingSpeedTest
-pip3 install doit, tomli, build, babel, sphinx, flake8, pydocstyle
+pip3 install doit tomli build babel sphinx flake8 pydocstyle
 doit wheel
 cd ..
 mkdir test_wheel
