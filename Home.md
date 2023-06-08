@@ -50,60 +50,38 @@ python3 -m unittest -v
 
 ### Обновление и компиляция перевода:
 ```
-TODO
-```
-В репозитории с исходниками (в корневой директории):
-```
-TODO
+doit po
+#Обновите перевод в app/translations/ru/LC_MESSAGES/messages.po
+doit mo 
 ```
 
 ### Сборка колеса(wheel):
 ```
 doit wheel
 ```
-В репозитории с исходниками:
-```
-python3 -m build -w
-```
+
 ### Сборки архива с исходниками:
 ```
 doit sdist
 ```
-В репозитории с исходниками:
-```
-python3 -m build -s
-```
+
 ### Создание HTML документации и её просмотр:
 ```
 doit html
 google-chrome build/html/index.html
 ```
-В репозитории с исходниками:
-```
-sphinx-build -M html doc build
-google-chrome build/html/index.html
-```
+
 ### Проверка стиля кода согласно flake8:
 ```
 doit style
 ```
-В репозитории с исходниками:
-```
-flake8 app
-```
+
 ### Проверка стиля кода согласно pydocstyle:
 ```
 doit docstyle
 ```
-В репозитории с исходниками:
-```
-pydocstyle app
-```
+
 ### Очистка всех генератов
 ```
 doit myclean
-```
-В репозитории с исходниками:
-```
-git clean -xdf
 ```
